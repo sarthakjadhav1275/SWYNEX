@@ -20,6 +20,8 @@ Task 1/
 ├── CHECKLIST/              # Submission requirements
 │   └── submission-checklist.pdf # Checklist for submission verification
 ├── DOCUMENTATION/          # Final deliverables
+│   ├── TASK1-EXPLANATION.md # Visual walkthrough, screenshots & LinkedIn draft
+│   ├── assets/              # Rendered workflow, data summary & validation PNGs
 │   ├── corrected_workflow-map.md # Final workflow documentation
 │   ├── workflow-authoring-script.js # Workflow orchestration script
 │   ├── working-practice-data.csv # Enriched data with routing decisions
