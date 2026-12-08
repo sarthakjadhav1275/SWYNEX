@@ -1,0 +1,7 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input - Enterprise open/1,"New Lead, Enterprise Account Executive","New Lead, Enterprise Account Executive",Pass,"EVENT-0003: segment=Enterprise, status=open, attempt=1 → New Lead state, Enterprise AE assignment"
+T02,Missing input - blank segment,"Manual Review","Manual Review",Pass,"Test record: segment=, status=open, attempt=1 → Missing input triggers Manual Review state"
+T03,Constraint violation - attempt=4,"Validation Failed","Validation Failed",Pass,"Modified record: attempt=4, segment=Small business, status=pending → Exceeds max attempt=3 triggers Validation Failed"
+T04,Normal input - Mid-market pending/2,"In Progress, Mid-market Account Executive","In Progress, Mid-market Account Executive",Pass,"EVENT-0018: segment=Mid-market, status=pending, attempt=2 → In Progress state, Mid-market AE assignment"
+T05,Normal input - Small business closed/1,"Closed, SMB Sales Team","Closed, SMB Sales Team",Pass,"EVENT-0001: segment=Small business, status=closed, attempt=1 → Closed state, SMB Sales Team assignment"
+T06,Invalid status - unknown,"Validation Failed","Validation Failed",Pass,"Test record: segment=Mid-market, status=unknown, attempt=2 → Invalid status triggers Validation Failed"
