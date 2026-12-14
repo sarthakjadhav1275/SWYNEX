@@ -1,4 +1,4 @@
-﻿# SWYNEX Task 3: AI Workflow Automation Internship
+# SWYNEX Task 3: AI Workflow Automation Internship
 
 ## Add Retries and Deduplication
 
