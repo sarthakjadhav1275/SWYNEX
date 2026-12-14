@@ -1,0 +1,38 @@
+{
+  "max_retries": 3,
+  "practice_records_routed": 24,
+  "replay_dedup_checks": [
+    {
+      "event_id": "EVENT-0001",
+      "dedup_status": "duplicate_skipped"
+    },
+    {
+      "event_id": "EVENT-0002",
+      "dedup_status": "duplicate_skipped"
+    },
+    {
+      "event_id": "EVENT-0003",
+      "dedup_status": "duplicate_skipped"
+    },
+    {
+      "event_id": "EVENT-0004",
+      "dedup_status": "duplicate_skipped"
+    },
+    {
+      "event_id": "EVENT-0005",
+      "dedup_status": "duplicate_skipped"
+    }
+  ],
+  "webhook_count_total": 26,
+  "idempotency_keys_cached": 26,
+  "dead_letter_count": 1,
+  "dead_letters": [
+    {
+      "webhook_id": "WH-TEST-RETRY-FAIL-006",
+      "event_id": "TEST-RETRY-FAIL-006",
+      "attempts": 3,
+      "reason": "Exhausted max_retries=3",
+      "timestamp_utc": "2026-12-14T07:50:03.937602+00:00"
+    }
+  ]
+}
