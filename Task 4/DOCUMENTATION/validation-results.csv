@@ -1,0 +1,7 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input - Enterprise open/1 (sandbox),"HTTP 200, New Lead, dedup=new, delivered","HTTP 200, New Lead, dedup=new, delivery=delivered",Pass,"key=T4-NORM-001 -> HTTP 200, owner=Enterprise Account Executive, sandbox=http://127.0.0.1:63942"
+T02,Missing or empty input - blank segment,"HTTP 422, Manual Review, retries=0","HTTP 422, Manual Review, retries=0",Pass,"key=T4-MISS-002 -> HTTP 422, state=Manual Review, not_dispatched"
+T03,Constraint violation - attempt=4 (> max 3),"HTTP 400, Validation Failed, retries=0","HTTP 400, Validation Failed, retries=0",Pass,"key=T4-CONSTR-003 -> HTTP 400, state=Validation Failed, not_dispatched"
+T04,Repeated events - replay all 24 practice leads,"24/24 duplicate_skipped, webhook_count=24","24/24 duplicate_skipped, webhook_count=24",Pass,All 24 events replayed with Idempotency-Key -> 0 extra webhooks emitted
+T05,Failure handling - 5x 503 exhausts retries into dead_letters,"HTTP 502, retries=3, dead_letter_count=1","HTTP 502, retries=3, dead_letter_count=1",Pass,"key=T4-REC-005 -> HTTP 502, delivery=retry_exhausted_dead_letter, not cached"
+T06,Failure recovery - Runbook replay of dead-lettered event + re-dedup,Replay 1: HTTP 200 delivered/recovered; Replay 2: duplicate_skipped,Replay 1: HTTP 200 delivered_after_retry (retries=3); Replay 2: duplicate_skipped,Pass,Dead-lettered T4-REC-005 recovered cleanly on replay (clearing remaining 2 transient 503s) and was then cached idempotently

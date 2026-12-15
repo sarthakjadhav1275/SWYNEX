@@ -1,0 +1,10 @@
+{
+  "outreach_mode": "local_sandbox_no_real_outreach",
+  "practice_records_tested": 24,
+  "repeated_events_skipped": 24,
+  "validation_cases_passed": 6,
+  "total_webhooks_delivered": 26,
+  "idempotency_keys_cached": 26,
+  "dead_letters_captured": 1,
+  "dead_letter_recovery_verified": true
+}

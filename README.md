@@ -9,7 +9,7 @@ SWYNEX/
 ├── Task 1/   # Map workflow (Lead Routing) — Completed
 ├── Task 2/   # Connect mock APIs and webhooks — Completed
 ├── Task 3/   # Add retries and deduplication — Completed
-├── Task 4/   # Pending
+├── Task 4/   # Test and document workflow (Runbook) — Completed
 ├── Task 5/   # Pending
 ├── .gitignore
 └── README.md
@@ -22,7 +22,7 @@ SWYNEX/
 | Task 1 | Map workflow (Simulated Lead Routing) | Completed | [Task 1](./Task%201/README.md) |
 | Task 2 | Connect mock APIs and webhooks | Completed | [Task 2](./Task%202/README.md) |
 | Task 3 | Add retries and deduplication | Completed | [Task 3](./Task%203/README.md) |
-| Task 4 | TBD | Pending | [Task 4](./Task%204/README.md) |
+| Task 4 | Test and document workflow (Runbook) | Completed | [Task 4](./Task%204/README.md) |
 | Task 5 | TBD | Pending | [Task 5](./Task%205/README.md) |
 
 ## Standard Task Folder Layout
